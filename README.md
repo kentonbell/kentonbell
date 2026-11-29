@@ -13,7 +13,8 @@ I'm Kenton. I'm a full-stack developer who especially enjoys building web and na
 
 📍 Based in Langley, BC, and seeking 2027 new-grad software engineering opportunities, especially frontend and mobile development. [Let's connect](https://www.linkedin.com/in/kentonjbell/) or [email me](mailto:kentonjbell@gmail.com).
 
-🎓 B.Sc. in Computing Science @[Trinity Western University](https://www.twu.ca/academics/faculty-natural-applied-sciences/computing-science) expected to graduate April 2027. Previously studied at Eastern Washington University. B.A. in Intercultural Religious Studies @[TWU](https://www.twu.ca/academics/faculty-humanities-social-sciences/intercultural-religious-studies).
+🎓 B.Sc. in Computing Science @[Trinity Western University](https://www.twu.ca/academics/faculty-natural-applied-sciences/computing-science) expected to graduate April 2027. 
+I previously studied at Eastern Washington University. I also will have a BA in Intercultural Religious Studies @[TWU](https://www.twu.ca/academics/faculty-humanities-social-sciences/intercultural-religious-studies).
 
 🏐 Building VOS — volleyball tournament software using React, Next.js, AWS, and PostgreSQL. I built its playoff-bracket generation algorithm, which has been used in actual tournaments!
 
