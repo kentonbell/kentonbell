@@ -8,28 +8,33 @@
 
 
 
+# Hey future friend 👋
+I'm Kenton. I'm a full-stack developer who especially enjoys building web and native iOS apps that help people in their everyday lives. I'm also a disciple, collegiate athlete, music producer, and student. When I'm away from a screen, you'll probably find me running, making music, or playing in the leaves.
 
+📍 Based in Langley, BC, and seeking 2027 new-grad software engineering opportunities, especially frontend and mobile development. [Let's connect](https://www.linkedin.com/in/kentonjbell/) or[email me](mailto:kentonjbell@gmail.com).
 
-# Hey future friend 👋🍁
+🎓 B.Sc. in Computing Science @[Trinity Western University](https://www.twu.ca/academics/faculty-natural-applied-sciences/computing-science) — expected April 2027. Previously studied at Eastern Washington University.
 
-I'm Kenton - I'm a fullstack developer, disciple, collegiate athlete, producer, and student. When I'm not playing in the leaves, I work on random projects in my free time. My [portfolio](https://linktr.ee/kentn) is probably outdated, so dm me! I'd love to catch up
+   🎓 B.A. in Intercultural Religious Studies @[TWU](https://www.twu.ca/academics/faculty-humanities-social-sciences/intercultural-religious-studies) — expected April 2027.
 
-🎓 B.S. in Computer Science Started @ [Eastern Washington University](https://www.ewu.edu/cstem/csee/computer-science-bcs/) & Finishing @ [Trinity Western University](https://www.twu.ca/academics/faculty-natural-applied-sciences/computing-science) 2027. 
+🏐 Building VOS — volleyball tournament software using React, Next.js,AWS, and PostgreSQL. I built its playoff-bracket generation algorithm, which has been used in actual tournaments.
 
-🎓 B.A. in Intercultural Religous Studies @ [TWU](https://www.twu.ca/academics/faculty-humanities-social-sciences/intercultural-religious-studies) 2027. 
-
-📖 Studying Cross-Platform Applications and Rust Backend Support
-
-:seedling: Currently learning [Tarui](https://tauri.app), implenting in [TheTicTacMiniGame](https://github.com/kentonbell/TheTicTacMiniGame). 
+🌱 Developing MindfulList — my native iOS thesis app for personalized routines and guided practices, built with SwiftUI and SwiftData. Currently in TestFlight, with a February 2027 release target.
 
 🍃 Also writing a native Swift [rendition](https://github.com/kentonbell/TheMiniTinyChallenge-iOS) of [this java app](https://github.com/kentonbell/TheMiniTinyChallenge-Java).
+
+🚗 Co-leading a four-person driving-school software project. I independently built the entire React/TypeScript frontend: the public website, four role dashboards, and installable PWA. Currently preparing client demos. 
+
+🤝 Contributing mobile interfaces and PWA driver notifications to Relay Collective, community transportation software with a pilot in partner testing with The Salvation Army–Belkin Communities of Hope.
+
+
 
 
 
 
 
 <details>
-  <summary> Skills & Stats⚡</summary>
+  <summary> Skills & Stats⚡🍁</summary>
 
 
 ##### Programming Languages
