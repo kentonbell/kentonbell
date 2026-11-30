@@ -18,7 +18,7 @@ I previously studied at Eastern Washington University. I also will have a BA in 
 
 🏐 Building [VOS](https://www.volleyballoperatingsystem.com) — volleyball tournament software using React, Next.js, AWS, and PostgreSQL. I built its playoff-bracket generation algorithm, which has been used in actual tournaments!
 
-🌱 Developing MindfulList — my native iOS thesis app for personalized routines and guided practices, built with SwiftUI and SwiftData. Currently in TestFlight, with a February 2027 release target.
+🌱 Developing [MindfulList](https://github.com/kentonbell/MindfulList) — my native iOS thesis app for personalized routines and guided practices, built with SwiftUI and SwiftData. Currently in TestFlight, with a February 2027 release target.
 
 🍃 Also writing a native Swift [rendition](https://github.com/kentonbell/TheMiniTinyChallenge-iOS) of [this java app](https://github.com/kentonbell/TheMiniTinyChallenge-Java).
 
